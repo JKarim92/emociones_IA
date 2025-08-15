@@ -16,7 +16,7 @@ except LookupError:
 
 app = Flask(__name__)
 
-# Base de canciones por emoción (ahora con canciones en español)
+# Base de canciones por emoción
 recomendaciones = {
     "Happy": [
         "Happy – Pharrell", "Good Life – OneRepublic", "Walking on Sunshine – Katrina & The Waves",
